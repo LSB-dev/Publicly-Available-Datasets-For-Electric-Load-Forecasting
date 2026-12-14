@@ -78,11 +78,11 @@ So feel free to expand the list and initiate a pull request.
 
 #### Legend
 
-<sup>1</sup>Domain: Either system level load (S), residential load (R) or Industry (I)
+<sup>1</sup>Domain: Either system level load (S), residential load (R) or industrial load (I)
 
-<sup>2</sup>Resolution: In minutes, if not other stated (d=day, m=month, y=year, hz=1sec)
+<sup>2</sup>Resolution: In minutes, if not stated otherwise (d=day, m=month, y=year, hz=1sec)
 
-<sup>3</sup>Features: Electricity (E), Weather (W),  Extreme Weather Events, e.g. heat periods and taifune (xW), Temperature (T), Photovoltaic production (PV), Holiday features (H), Price (P)
+<sup>3</sup>Features: Electricity (E), Weather (W),  Temperature (T), Photovoltaic production (PV), Holiday features (H), Price (P), Extreme Weather Events (e.g. heat periods and taifune) (xW),
 
 <sup>4</sup>Duration: in number of months
 
